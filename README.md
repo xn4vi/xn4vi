@@ -22,7 +22,7 @@ Pronto, más. Si quieres enterarte cuando suba algo nuevo, sígueme en [X](https
 
 ## Certificaciones
 
-- **CRTP** · Certified Red Team Professional
+- **CRTP** · Certified Red Team Professional · [verificar](https://www.credential.net/f14c6786-a6d5-4a62-96a0-ac21ab690582)
 - **BSCP** · Burp Suite Certified Practitioner · [verificar](https://portswigger.net/web-security/e/c/b6287e2b9b41aa02)
 - **eWPT** · Web Application Penetration Tester · [verificar](https://certs.ine.com/9d23a72b-c800-4225-a53c-6609a8a1f6c0)
 - **eJPT** · Junior Penetration Tester · [verificar](https://certs.ine.com/8be2d6d0-2584-475b-96cc-045f19492af9)
