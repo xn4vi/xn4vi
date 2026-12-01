@@ -11,25 +11,14 @@ Llevo 6 años entre desarrollo y seguridad web, con más de 50 aplicaciones revi
 
 ## Proyectos
 
-<a href="https://github.com/xn4vi/corvus-red">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/corvus-red-oscuro.svg">
-    <img src="assets/corvus-red-claro.svg" alt="corvus-red: skill de Claude Code para auditorías de seguridad web autorizadas" width="100%">
-  </picture>
-</a>
-
 <a href="https://github.com/xn4vi/HackingWeb">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hackingweb-oscuro.svg">
-    <img src="assets/hackingweb-claro.svg" alt="HackingWeb: guía práctica de vulnerabilidades web en español" width="49%">
+    <img src="assets/hackingweb-claro.svg" alt="HackingWeb: guía práctica de vulnerabilidades web en español, con más de 200 laboratorios resueltos" width="100%">
   </picture>
 </a>
-<a href="https://github.com/xn4vi/WriteUps">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/writeups-oscuro.svg">
-    <img src="assets/writeups-claro.svg" alt="WriteUps: máquinas Windows y Active Directory de Hack The Box" width="49%">
-  </picture>
-</a>
+
+Pronto, más. Si quieres enterarte cuando suba algo nuevo, sígueme en [X](https://x.com/IvanPerezF_).
 
 ## Certificaciones
 
